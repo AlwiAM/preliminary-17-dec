@@ -64,6 +64,9 @@ const productInventory = {
     return `Product ${name} sudah berhasil ditambahkan`;
   },
 };
+try {
+  console.log(productInventory.addProduct(3, "Keyboard", -300000, 50));
+} catch (error) {
+  console.log("Error: ", error.message);
+}
 
-console.log(productInventory.data);
-console.log(productInventory.addProduct(3, "Keyboard", 300000, 50));
